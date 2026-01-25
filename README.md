@@ -38,7 +38,7 @@ A dark-themed music dashboard featuring:
 * **Google Fonts (Montserrat)** – Typography
 * **Font Awesome Icons** – UI icons
 
----
+
 
 ---
 
